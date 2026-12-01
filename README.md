@@ -40,6 +40,20 @@ package at the end was built in the tab.*
 
 ---
 
+<!-- downloads:start -->
+
+## Download
+
+**[v0.4.0](https://github.com/stoatworks-labs/birddog-play-patcher/releases/tag/v0.4.0)**
+
+This release contains:
+
+- [`birddog-play-patcher-kit-0.4.0.zip`](https://github.com/stoatworks-labs/birddog-play-patcher/releases/download/v0.4.0/birddog-play-patcher-kit-0.4.0.zip) — Patcher kit (installer and modules), 25 MB
+
+All builds, checksums and release notes: [github.com/stoatworks-labs/birddog-play-patcher/releases](https://github.com/stoatworks-labs/birddog-play-patcher/releases).
+
+<!-- downloads:end -->
+
 ## Why no upload, and no decryption
 
 BirdDog's updater extracts the uploaded archive and runs `./update` from it as root:
