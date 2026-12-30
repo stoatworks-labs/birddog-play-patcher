@@ -3,7 +3,7 @@ module github.com/stoatworks-labs/bdcam
 go 1.26.0
 
 require (
-	github.com/datarhei/gosrt v0.14.0
+	github.com/datarhei/gosrt v0.15.0
 	github.com/ebitengine/purego v0.11.3
 )
 
